@@ -1,5 +1,11 @@
 # numpy-gpt2
 
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![NumPy](https://img.shields.io/badge/numpy-only-orange)
+![License](https://img.shields.io/github/license/xigh/numpy-gpt2)
+![Model](https://img.shields.io/badge/model-GPT--2%20small-lightgrey)
+![Purpose](https://img.shields.io/badge/purpose-educational-critical)
+
 A minimal **GPT-2 inference implementation using NumPy only**.
 
 No PyTorch.  
