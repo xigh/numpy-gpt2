@@ -90,6 +90,9 @@ def generate_text(
         next_token_text = tokenizer.decode([next_token])
         print(f"{next_token_text}", end="", flush=True)
 
+        # Add token to sequence so returned text matches printed output.
+        generated_tokens.append(next_token)
+
         # Check stop conditions
         if stop_tokens and (
             next_token in stop_token_ids or next_token_text.strip() in stop_token_texts
@@ -98,8 +101,6 @@ def generate_text(
                 print(f"\nStop token encountered: '{next_token_text}'")
             break
 
-        # Add token to sequence
-        generated_tokens.append(next_token)
         next_token_array = np.array([next_token], dtype=np.int64)
         current_input = cat([current_input, next_token_array], axis=0)
 
